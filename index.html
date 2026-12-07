@@ -1,1 +1,909 @@
-Start here to replace this in AI
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Khanh Nguyen — UX Designer and Visual Creative.">
+
+    <title>KOPY® — UX Design Portfolio</title>
+
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'media',
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F8F7F4',
+                        ink: '#202020',
+                        night: '#171717',
+                        rose: '#A12F60',
+                        blush: '#F6AFCD'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-paper text-ink dark:bg-night dark:text-white font-sans antialiased">
+
+    <a class="skip-link" href="#main">
+        Skip to main content
+    </a>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+        <nav class="container flex flex-wrap items-center justify-between gap-5 py-6"
+             aria-label="Main navigation">
+
+            <a href="#home" class="brand">
+                <img src="images/logo.png" alt="" width="40" height="40">
+                <span>KOPY®</span>
+            </a>
+
+            <ul class="flex flex-wrap items-center gap-6 text-sm font-medium">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main" class="container">
+
+        <!-- HERO SECTION -->
+
+        <section id="home" class="hero text-center">
+
+            <p class="eyebrow">
+                UX Designer · Visual Creative · Ontario, Canada
+            </p>
+
+            <h1>
+                Making complex things
+                <br class="hidden md:block">
+                feel <em>simple.</em>
+            </h1>
+
+            <p class="hero-description mx-auto">
+                Hi, I'm Khanh Nguyen, also known as Kopy.
+                I turn ambiguous ideas into usable interfaces
+                through research, visual storytelling and
+                thoughtful prototyping.
+            </p>
+
+            <a href="#work" class="primary-button">
+                Explore my work
+                <span aria-hidden="true">↘</span>
+            </a>
+
+            <div class="hero-bottom flex flex-wrap justify-between gap-4">
+                <span>DESIGN PORTFOLIO</span>
+                <span>SELECTED WORK / 2026</span>
+            </div>
+
+        </section>
+
+
+        <!-- SELECTED WORK -->
+
+        <section id="work" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">01 / Portfolio</p>
+                    <h2>Selected work.</h2>
+                </div>
+
+                <p class="muted">
+                    UX · Information Design · Branding
+                </p>
+            </div>
+
+            <!-- FEATURED PROJECT: MEDICHECK -->
+
+            <article class="project featured-project">
+
+                <a href="#medicheck" class="project-link">
+
+                    <div class="project-cover medical-cover">
+                        <img src="images/medicheck.webp"
+                             alt="MediCheck healthcare application showing mobile login, medication management, appointments and order confirmation.">
+                    </div>
+
+                    <div class="project-info">
+
+                        <div>
+                            <p class="eyebrow">01 / UX & UI Design</p>
+
+                            <h3>MediCheck</h3>
+
+                            <p class="muted">
+                                Simplifying everyday healthcare
+                                through a connected mobile experience.
+                            </p>
+                        </div>
+
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+
+                    </div>
+
+                    <div class="tags">
+                        <span>UX Design</span>
+                        <span>Mobile Application</span>
+                        <span>Product Concept</span>
+                    </div>
+
+                </a>
+
+            </article>
+
+
+            <div class="grid md:grid-cols-2 gap-10">
+
+                <!-- PROJECT 2: DA WICI LAB -->
+
+                <article class="project">
+
+                    <a href="#dawici" class="project-link">
+
+                        <div class="project-cover lab-cover">
+
+                            <img src="images/mockups.webp"
+                                 alt="Mobile interface mockups for the Da Wici Lab Branding and 2D Design station."
+                                 loading="lazy">
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <div>
+                                <p class="eyebrow">
+                                    02 / Information Design
+                                </p>
+
+                                <h3>Da Wici Lab</h3>
+
+                                <p class="muted">
+                                    Connecting physical signage and digital
+                                    experiences for makerspace users.
+                                </p>
+                            </div>
+
+                            <span class="project-arrow"
+                                  aria-hidden="true">↗</span>
+
+                        </div>
+
+                        <div class="tags">
+                            <span>Information Architecture</span>
+                            <span>UI Design</span>
+                            <span>Print Design</span>
+                        </div>
+
+                    </a>
+
+                </article>
+
+
+                <!-- PROJECT 3: COFFEE BRANDING -->
+
+                <article class="project">
+
+                    <a href="#phinahouse" class="project-link">
+
+                        <div class="project-cover coffee-cover">
+
+                            <img src="images/coffee-cup.webp"
+                                 alt="Phinahouse coffee brand identity applied to takeaway coffee packaging."
+                                 loading="lazy">
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <div>
+                                <p class="eyebrow">
+                                    03 / Brand Collaboration
+                                </p>
+
+                                <h3>Phinahouse</h3>
+
+                                <p class="muted">
+                                    Exploring Vietnamese coffee culture
+                                    through a warm visual identity.
+                                </p>
+
+                            </div>
+
+                            <span class="project-arrow"
+                                  aria-hidden="true">↗</span>
+
+                        </div>
+
+                        <div class="tags">
+                            <span>Brand Identity</span>
+                            <span>Visual Design</span>
+                            <span>Collaboration</span>
+                        </div>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEDICHECK CASE STUDY -->
+
+        <section id="medicheck" class="section">
+
+            <p class="eyebrow">
+                Case Study 01 / UX Product Design
+            </p>
+
+            <h2>Healthcare, made simpler.</h2>
+
+            <p class="case-intro">
+                MediCheck explores how a mobile application can
+                bring everyday healthcare activities together
+                in one organized digital experience.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6 project-details">
+
+                <div>
+                    <p class="eyebrow">Discipline</p>
+                    <p>UX / UI Design</p>
+                </div>
+
+                <div>
+                    <p class="eyebrow">Deliverable</p>
+                    <p>Mobile Application Concept</p>
+                </div>
+
+                <div>
+                    <p class="eyebrow">Year</p>
+                    <p>2026</p>
+                </div>
+
+            </div>
+
+            <figure class="case-image medical-background">
+
+                <img src="images/medicheck.webp"
+                     alt="MediCheck interface overview including medication reminders, appointment scheduling, login and order tracking."
+                     loading="lazy">
+
+                <figcaption>
+                    MediCheck — Mobile interface overview.
+                </figcaption>
+
+            </figure>
+
+            <div class="grid md:grid-cols-2 gap-10 mt-10">
+
+                <div>
+                    <h3>The challenge</h3>
+
+                    <p class="muted mt-3">
+                        Managing medications, appointments and healthcare
+                        services can involve navigating multiple platforms
+                        and remembering important information.
+                        MediCheck explores a more centralized approach
+                        to these everyday activities.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>The design approach</h3>
+
+                    <p class="muted mt-3">
+                        The interface uses a consistent blue visual identity,
+                        card-based layouts and recognizable icons to
+                        organize information and make important actions
+                        easier to identify.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mt-10">
+
+                <h3>Key features</h3>
+
+                <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 mt-5">
+
+                    <div class="feature">
+                        <span>01</span>
+                        <h4>Medication management</h4>
+                        <p>Organized medication information and reminders.</p>
+                    </div>
+
+                    <div class="feature">
+                        <span>02</span>
+                        <h4>Appointments</h4>
+                        <p>Accessible scheduling and upcoming appointments.</p>
+                    </div>
+
+                    <div class="feature">
+                        <span>03</span>
+                        <h4>Healthcare services</h4>
+                        <p>Discovery of relevant healthcare services.</p>
+                    </div>
+
+                    <div class="feature">
+                        <span>04</span>
+                        <h4>Order tracking</h4>
+                        <p>Clear order confirmation and tracking information.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="muted mt-8">
+                This project is presented as a design concept,
+                rather than a deployed healthcare service.
+            </p>
+
+            <a href="#work" class="text-link">
+                ↑ Back to selected work
+            </a>
+
+        </section>
+
+
+        <!-- DA WICI LAB CASE STUDY -->
+
+        <section id="dawici" class="section">
+
+            <p class="eyebrow">
+                Case Study 02 / Information Design
+            </p>
+
+            <h2>From information to action.</h2>
+
+            <p class="case-intro">
+                Designing a connected physical and digital
+                experience for the Branding &amp; 2D Design
+                station at Da Wici Lab.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6 project-details">
+
+                <div>
+                    <p class="eyebrow">Project type</p>
+                    <p>Academic Group Project</p>
+                </div>
+
+                <div>
+                    <p class="eyebrow">Course</p>
+                    <p>UX205 — Information Design</p>
+                </div>
+
+                <div>
+                    <p class="eyebrow">Deliverables</p>
+                    <p>Poster &amp; Mobile Website</p>
+                </div>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10 mt-10">
+
+                <div>
+
+                    <h3>The challenge</h3>
+
+                    <p class="muted mt-3">
+                        Students visiting a makerspace may be unfamiliar
+                        with available equipment, station procedures and
+                        safety requirements. Our team explored how
+                        information design could make these resources
+                        easier to understand and navigate.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Our solution</h3>
+
+                    <p class="muted mt-3">
+                        We developed a station poster and a mobile-first
+                        website that communicate essential information
+                        through clear visual hierarchy, illustrations,
+                        recognizable icons and organized content.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRINT DESIGN -->
+
+            <div class="mt-12">
+
+                <p class="eyebrow">Part A / Physical Experience</p>
+
+                <h3 class="large-subtitle">Designed to be noticed.</h3>
+
+                <div class="grid md:grid-cols-2 gap-6 mt-6">
+
+                    <figure>
+
+                        <img src="images/poster.webp"
+                             class="rounded-xl w-full"
+                             alt="Final Station 4C poster with bold pink typography, equipment illustrations, station information and safety guidance."
+                             loading="lazy">
+
+                        <figcaption>
+                            Final makerspace station poster.
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img src="images/poster-process.webp"
+                             class="rounded-xl w-full"
+                             alt="Graphical abstract showing poster inspiration, illustrations and visual design rationale."
+                             loading="lazy">
+
+                        <figcaption>
+                            Visual research and graphical abstract.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <p class="muted mt-6">
+                    Bold typography, high-contrast colours and
+                    illustrated equipment help communicate the
+                    station's identity. The QR code establishes
+                    a connection between the printed poster
+                    and the digital experience.
+                </p>
+
+            </div>
+
+
+            <!-- DIGITAL DESIGN -->
+
+            <div class="mt-12">
+
+                <p class="eyebrow">Part B / Digital Experience</p>
+
+                <h3 class="large-subtitle">
+                    Information at your fingertips.
+                </h3>
+
+                <figure class="case-image mt-6">
+
+                    <img src="images/process.webp"
+                         alt="Six low-fidelity wireframes, six high-fidelity screens and mobile mockups demonstrating the Da Wici Lab website design process."
+                         loading="lazy">
+
+                    <figcaption>
+                        Design progression from low-fidelity
+                        wireframes to high-fidelity interfaces.
+                    </figcaption>
+
+                </figure>
+
+                <div class="grid md:grid-cols-2 gap-10 mt-8">
+
+                    <div>
+                        <h3>Mobile-first approach</h3>
+
+                        <p class="muted mt-3">
+                            Since students may access the website
+                            by scanning the poster's QR code,
+                            our team prioritized a mobile-first layout.
+                            Information was divided into six sections
+                            with consistent navigation.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3>Iteration and refinement</h3>
+
+                        <p class="muted mt-3">
+                            We developed low-fidelity wireframes before
+                            refining the visual hierarchy, typography,
+                            spacing, icons and colour system in the
+                            high-fidelity interface.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="feature mt-10">
+
+                <h3>Project reflection</h3>
+
+                <p class="muted mt-3">
+                    This project helped me understand how information
+                    design changes between physical and digital
+                    environments. An effective design needs to
+                    communicate clearly while supporting the context
+                    in which people interact with it.
+                </p>
+
+                <p class="muted mt-3">
+                    Collaborative project by Group 7:
+                    Kopy, Kayla and Cess.
+                </p>
+
+            </div>
+
+            <a href="#work" class="text-link">
+                ↑ Back to selected work
+            </a>
+
+        </section>
+
+
+        <!-- COFFEE BRANDING CASE STUDY -->
+
+        <section id="phinahouse" class="section">
+
+            <p class="eyebrow">
+                Case Study 03 / Branding Collaboration
+            </p>
+
+            <h2>More than a cup of coffee.</h2>
+
+            <p class="case-intro">
+                A coffee branding collaboration exploring the
+                relationship between Vietnamese coffee culture,
+                visual identity and everyday brand experiences.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6 project-details">
+
+                <div>
+                    <p class="eyebrow">Brand</p>
+                    <p>Phinahouse</p>
+                </div>
+
+                <div>
+                    <p class="eyebrow">Discipline</p>
+                    <p>Visual Identity &amp; Branding</p>
+                </div>
+
+                <div>
+                    <p class="eyebrow">Project type</p>
+                    <p>Brand Collaboration</p>
+                </div>
+
+            </div>
+
+
+            <!-- ALL THREE COFFEE IMAGES IN ONE PROJECT -->
+
+            <div class="coffee-gallery mt-10">
+
+                <figure class="coffee-main">
+
+                    <img src="images/coffee-cup.webp"
+                         alt="Phinahouse logo applied to a white takeaway coffee cup in a warm café setting."
+                         loading="lazy">
+
+                    <figcaption>Packaging application</figcaption>
+
+                </figure>
+
+                <figure>
+
+                    <img src="images/coffee-logo.webp"
+                         alt="Cream Phinahouse logo inspired by a Vietnamese coffee filter on a textured brown background."
+                         loading="lazy">
+
+                    <figcaption>Visual identity</figcaption>
+
+                </figure>
+
+                <figure>
+
+                    <img src="images/coffee-storefront.webp"
+                         alt="Phinahouse logo applied to a café storefront."
+                         loading="lazy">
+
+                    <figcaption>Environmental application</figcaption>
+
+                </figure>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10 mt-10">
+
+                <div>
+
+                    <h3>The visual concept</h3>
+
+                    <p class="muted mt-3">
+                        The identity draws inspiration from the
+                        traditional Vietnamese phin coffee filter.
+                        Its recognizable silhouette creates a
+                        connection to the cultural experience
+                        of Vietnamese coffee.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Across different touchpoints</h3>
+
+                    <p class="muted mt-3">
+                        The warm brown and cream palette creates
+                        a cohesive visual atmosphere, while the
+                        logo is explored through packaging,
+                        textured materials and storefront applications.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <a href="#work" class="text-link">
+                ↑ Back to selected work
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section id="about" class="section">
+
+            <div class="grid md:grid-cols-2 gap-12">
+
+                <div>
+
+                    <p class="eyebrow">02 / About me</p>
+
+                    <h2>
+                        Curious by nature.
+                        <br>
+                        <em>Intentional by design.</em>
+                    </h2>
+
+                    <div class="personal-logo">
+
+                        <img src="images/logo.png"
+                             alt="Kopy personal brand symbol.">
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <h3>Hey, I'm Khanh!</h3>
+
+                    <p class="muted mt-5">
+                        I'm a second-year User Experience Design
+                        student at Wilfrid Laurier University,
+                        interested in the intersection of research,
+                        interaction design and visual communication.
+                    </p>
+
+                    <p class="muted mt-5">
+                        I enjoy turning complex information and
+                        ambiguous ideas into clear, approachable
+                        experiences. My design approach combines
+                        curiosity, visual experimentation and
+                        thoughtful problem-solving.
+                    </p>
+
+                    <p class="muted mt-5">
+                        Beyond design, I enjoy drawing, photography,
+                        music and exploring different creative
+                        mediums. These interests influence how I
+                        observe details, communicate ideas and
+                        approach new challenges.
+                    </p>
+
+                    <div class="mt-8">
+
+                        <p class="eyebrow">Education</p>
+
+                        <h3 class="mt-2">
+                            Wilfrid Laurier University
+                        </h3>
+
+                        <p class="muted">
+                            User Experience Design
+                            <br>
+                            Brantford, Ontario, Canada
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCE -->
+
+        <section id="experience" class="section">
+
+            <p class="eyebrow">03 / Professional development</p>
+
+            <h2>Beyond the classroom.</h2>
+
+            <div class="grid md:grid-cols-2 gap-12 mt-10">
+
+                <div>
+
+                    <h3>Experience</h3>
+
+                    <div class="experience-entry">
+
+                        <p class="eyebrow">2026 — Present</p>
+
+                        <h4>Recruitment Ambassador</h4>
+
+                        <p class="muted">Wilfrid Laurier University</p>
+
+                        <p class="mt-3">
+                            Communicating campus information,
+                            guiding prospective students and
+                            families, and adapting presentations
+                            to different audience needs.
+                        </p>
+
+                    </div>
+
+                    <div class="experience-entry">
+
+                        <p class="eyebrow">Student Leadership</p>
+
+                        <h4>VP, Marketing &amp; Engagement</h4>
+
+                        <p class="muted">Art Hawks Council</p>
+
+                        <p class="mt-3">
+                            Creating promotional materials,
+                            supporting student engagement and
+                            contributing to event communication
+                            through visual design.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <h3>Design toolkit</h3>
+
+                    <div class="skill-group">
+
+                        <h4>Research &amp; Strategy</h4>
+
+                        <div class="tags">
+                            <span>UX Research</span>
+                            <span>Information Architecture</span>
+                            <span>Usability Testing</span>
+                            <span>Problem Framing</span>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-group">
+
+                        <h4>Design &amp; Prototyping</h4>
+
+                        <div class="tags">
+                            <span>Wireframing</span>
+                            <span>UI Design</span>
+                            <span>Prototyping</span>
+                            <span>Branding</span>
+                            <span>Information Design</span>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-group">
+
+                        <h4>Software &amp; Tools</h4>
+
+                        <div class="tags">
+                            <span>Figma</span>
+                            <span>Photoshop</span>
+                            <span>Procreate</span>
+                            <span>Canva</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="section contact-section text-center">
+
+            <p class="eyebrow">04 / Get in touch</p>
+
+            <h2>
+                Good design starts
+                <br>
+                with a <em>conversation.</em>
+            </h2>
+
+            <p class="case-intro mx-auto">
+                I'm interested in creative collaborations,
+                design opportunities and projects that
+                challenge me to think differently.
+            </p>
+
+            <!-- Add your real professional links here. -->
+
+            <p class="mt-6">
+                Khanh Nguyen
+                <br>
+                UX Design · Wilfrid Laurier University
+            </p>
+
+            <a href="#home" class="primary-button">
+                Back to top ↑
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container flex flex-wrap justify-between gap-5 py-8">
+
+            <span>© 2026 KOPY® — Khanh Nguyen</span>
+
+            <span>
+                Designed with intention.
+                Built with AI-assisted HTML &amp; Tailwind CSS.
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
