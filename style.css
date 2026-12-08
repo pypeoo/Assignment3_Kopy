@@ -3,7 +3,7 @@
 
 
 /* =====================================
-   01. DESIGN SYSTEM
+   01. DESIGN SYSTEM — LIGHT MODE
 ===================================== */
 
 :root {
@@ -20,7 +20,9 @@
 }
 
 
-/* AUTOMATIC DARK MODE */
+/* =====================================
+   02. AUTOMATIC DARK MODE
+===================================== */
 
 @media (prefers-color-scheme: dark) {
 
@@ -39,10 +41,12 @@
 
 
 /* =====================================
-   02. GLOBAL STYLES
+   03. GLOBAL STYLES
 ===================================== */
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
@@ -72,6 +76,10 @@ img {
     height: auto;
 }
 
+figure {
+    margin: 0;
+}
+
 a {
     color: inherit;
     text-decoration: none;
@@ -84,7 +92,7 @@ a {
 .eyebrow {
     font-size: 0.75rem;
     font-weight: 600;
-    letter-spacing: 0.11em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--muted);
 }
@@ -117,7 +125,7 @@ em {
 
 
 /* =====================================
-   03. NAVIGATION
+   04. NAVIGATION & PERSONAL BRAND
 ===================================== */
 
 .site-header {
@@ -133,25 +141,27 @@ em {
 .brand img {
     width: 44px;
     height: 44px;
-    padding: 9px;
+    padding: 3px;
     object-fit: contain;
-    background: #20211F;
+    background: #000000;
     border-radius: 50%;
 }
 
 .brand-name {
-    display: block;
-    font-size: 1.35rem;
+    display: inline-block;
+    font-size: 1.5rem;
     font-weight: 800;
     line-height: 1.2;
-    letter-spacing: -0.06em;
+    letter-spacing: -0.07em;
 }
 
-.brand-caption {
-    display: block;
-    font-size: 0.72rem;
-    color: var(--muted);
-    letter-spacing: 0.02em;
+.brand-name sup {
+    position: relative;
+    top: -0.5em;
+    margin-left: 3px;
+    font-size: 0.48em;
+    font-weight: 600;
+    vertical-align: baseline;
 }
 
 .nav-links {
@@ -161,7 +171,7 @@ em {
 
 .nav-links a {
     display: inline-block;
-    padding-block: 8px;
+    padding-block: 10px;
     transition: color 0.2s ease;
 }
 
@@ -173,11 +183,11 @@ em {
 
 
 /* =====================================
-   04. HERO
+   05. HERO SECTION
 ===================================== */
 
 .hero {
-    padding-top: clamp(80px, 10vw, 150px);
+    padding-top: clamp(75px, 10vw, 140px);
     padding-bottom: 25px;
 }
 
@@ -186,14 +196,15 @@ em {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    font-size: 0.7rem;
-    letter-spacing: 0.12em;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
     font-weight: 600;
     color: var(--muted);
 }
 
 .status-dot {
     display: inline-block;
+    flex-shrink: 0;
     width: 8px;
     height: 8px;
     background: var(--accent);
@@ -201,12 +212,11 @@ em {
 }
 
 .hero h1 {
-    margin-top: 30px;
-    margin-bottom: 30px;
+    margin-block: 30px;
     font-size: clamp(3rem, 8.5vw, 7.8rem);
     line-height: 1.02;
     font-weight: 600;
-    letter-spacing: -0.08em;
+    letter-spacing: -0.075em;
 }
 
 .hero-description {
@@ -219,7 +229,7 @@ em {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 24px;
+    gap: 22px;
     margin-top: 32px;
     padding: 15px 26px;
     border-radius: 50px;
@@ -235,7 +245,7 @@ em {
 }
 
 .hero-footer {
-    margin-top: clamp(65px, 9vw, 120px);
+    margin-top: clamp(65px, 9vw, 110px);
     color: var(--muted);
     font-size: 0.7rem;
     font-weight: 600;
@@ -244,7 +254,7 @@ em {
 
 
 /* =====================================
-   05. SECTIONS
+   06. SECTION LAYOUT
 ===================================== */
 
 .section {
@@ -287,7 +297,7 @@ em {
 
 
 /* =====================================
-   06. PROJECT CARDS
+   07. PROJECT COVERS
 ===================================== */
 
 .featured-project {
@@ -296,6 +306,7 @@ em {
 
 .project-link {
     display: block;
+    min-width: 0;
 }
 
 .project-cover {
@@ -309,8 +320,10 @@ em {
 }
 
 .project-cover img {
+    display: block;
     width: 100%;
     height: 100%;
+    max-width: 100%;
     object-fit: contain;
     transition: transform 0.4s ease;
 }
@@ -329,22 +342,24 @@ em {
 }
 
 
-/* MEDICHECK COVER */
+/* MEDICHECK */
 
 .medical-cover {
     background: #050D24;
 }
 
 .medical-cover img {
+    width: 100%;
+    height: 100%;
     object-fit: contain;
 }
 
 
-/* DA WICI LAB COVER */
+/* DA WICI LAB */
 
 .lab-cover {
     background: #F3DCE5;
-    padding: clamp(12px, 3vw, 30px);
+    padding: clamp(12px, 2vw, 24px);
 }
 
 .lab-cover img {
@@ -352,18 +367,18 @@ em {
 }
 
 
-/* COFFEE COVER */
+/* PHINAHOUSE */
 
 .coffee-cover {
     background: #2D2119;
 }
 
 .coffee-cover img {
-    object-fit: cover;
+    object-fit: contain;
 }
 
 
-/* PROJECT INFORMATION */
+/* PROJECT TITLES */
 
 .project-info {
     display: flex;
@@ -386,7 +401,11 @@ em {
     font-size: 1.8rem;
     line-height: 1;
     margin-top: 8px;
+    flex-shrink: 0;
 }
+
+
+/* PROJECT TAGS */
 
 .tags {
     display: flex;
@@ -406,7 +425,7 @@ em {
 
 
 /* =====================================
-   07. CASE STUDY DETAILS
+   08. CASE STUDY DETAILS
 ===================================== */
 
 .project-details {
@@ -439,6 +458,7 @@ em {
 }
 
 .case-image img {
+    display: block;
     width: 100%;
     height: auto;
     object-fit: contain;
@@ -447,18 +467,19 @@ em {
 
 figcaption {
     margin-top: 12px;
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     color: var(--muted);
 }
 
 
-/* MEDICHECK CASE IMAGE */
+/* MEDICHECK FULL IMAGE */
 
 .medical-image {
     background: #050D24;
 }
 
 .medical-image img {
+    width: 100%;
     max-height: 760px;
     object-fit: contain;
 }
@@ -468,10 +489,16 @@ figcaption {
 }
 
 
-/* LAB MOCKUPS */
+/* DA WICI MOBILE MOCKUPS */
 
 .lab-image {
     background: #F3DCE5;
+}
+
+.lab-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
 .lab-image figcaption {
@@ -479,19 +506,27 @@ figcaption {
 }
 
 
-/* LOW-FI AND HIGH-FI PROCESS */
+/* LOW-FI TO HIGH-FI PROCESS */
 
 .process-image img {
-    max-width: 100%;
-    width: auto;
-    max-height: none;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
     margin-inline: auto;
+    object-fit: contain;
 }
 
 
-/* POSTER GALLERY */
+/* =====================================
+   09. POSTER GALLERY
+===================================== */
+
+.poster-gallery {
+    align-items: start;
+}
 
 .poster-gallery figure {
+    min-width: 0;
     margin: 0;
 }
 
@@ -505,7 +540,38 @@ figcaption {
 
 
 /* =====================================
-   08. FEATURE CARDS
+   10. COFFEE BRANDING GALLERY
+===================================== */
+
+.coffee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.coffee-gallery figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.coffee-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    background: #2D2119;
+    border-radius: 14px;
+}
+
+.coffee-gallery figcaption {
+    font-size: 0.85rem;
+}
+
+
+/* =====================================
+   11. FEATURE & REFLECTION CARDS
 ===================================== */
 
 .feature-card {
@@ -551,37 +617,7 @@ figcaption {
 
 
 /* =====================================
-   09. COFFEE BRANDING
-===================================== */
-
-.coffee-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    align-items: start;
-    gap: 16px;
-    margin-top: 40px;
-}
-
-.coffee-gallery figure {
-    margin: 0;
-    min-width: 0;
-}
-
-.coffee-gallery img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: contain;
-    background: #2D2119;
-    border-radius: 14px;
-}
-
-.coffee-gallery figcaption {
-    font-size: 0.8rem;
-}
-
-
-/* =====================================
-   10. ABOUT ME
+   12. ABOUT ME
 ===================================== */
 
 .personal-logo {
@@ -591,13 +627,14 @@ figcaption {
     width: 190px;
     height: 190px;
     margin-top: 30px;
-    background: #20211F;
+    background: #000000;
     border-radius: 20px;
+    overflow: hidden;
 }
 
 .personal-logo img {
-    width: 105px;
-    height: 105px;
+    width: 100%;
+    height: 100%;
     object-fit: contain;
 }
 
@@ -612,7 +649,7 @@ figcaption {
 
 
 /* =====================================
-   11. EXPERIENCE
+   13. PROFESSIONAL EXPERIENCE
 ===================================== */
 
 .experience-entry {
@@ -632,7 +669,7 @@ figcaption {
 
 
 /* =====================================
-   12. CONTACT & FOOTER
+   14. CONTACT & FOOTER
 ===================================== */
 
 .contact-section {
@@ -651,7 +688,7 @@ figcaption {
 
 
 /* =====================================
-   13. ACCESSIBILITY
+   15. ACCESSIBILITY
 ===================================== */
 
 a:focus-visible,
@@ -697,7 +734,7 @@ button:focus-visible {
 
 
 /* =====================================
-   14. TABLET
+   16. TABLET RESPONSIVE
 ===================================== */
 
 @media (max-width: 768px) {
@@ -735,7 +772,7 @@ button:focus-visible {
 
 
 /* =====================================
-   15. MOBILE
+   17. MOBILE RESPONSIVE
 ===================================== */
 
 @media (max-width: 480px) {
@@ -749,6 +786,11 @@ button:focus-visible {
         margin-block: 24px;
     }
 
+    .hero-label {
+        font-size: 0.65rem;
+        letter-spacing: 0.04em;
+    }
+
     .hero-description,
     .case-intro {
         font-size: 1rem;
@@ -759,10 +801,6 @@ button:focus-visible {
         justify-content: space-between;
         gap: 12px;
         font-size: 0.85rem;
-    }
-
-    .brand-caption {
-        font-size: 0.65rem;
     }
 
     .project-info {
@@ -778,7 +816,7 @@ button:focus-visible {
     }
 
     .tags span {
-        font-size: 0.7rem;
+        font-size: 0.72rem;
         padding: 5px 10px;
     }
 
@@ -787,9 +825,12 @@ button:focus-visible {
         height: 150px;
     }
 
-    .personal-logo img {
-        width: 85px;
-        height: 85px;
+    .featured-project {
+        margin-bottom: 40px;
+    }
+
+    .feature-card {
+        padding: 20px;
     }
 
 }
